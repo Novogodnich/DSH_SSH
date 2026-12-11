@@ -1,0 +1,12 @@
+- insert:
+    - id: ssh-remote
+      name: '@root-point.ru/ssh-remote'
+      config:
+        host: #HOST
+        port: #PORT
+        user: #USER
+        privateKeyPath: #PRIVATE KEY
+        hostKeyPolicy: accept-new
+        connectTimeoutSec: 15
+        commandTimeoutSec: 120
+        maxOutputBytes: 262144

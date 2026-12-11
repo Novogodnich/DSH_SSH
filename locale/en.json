@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SSH commands with approval",
+    "description": "Runs commands on a configured SSH server only after you approve the exact command line in the approval card. Every command needs its own decision: a rejection, a cancellation, a missing approval service, or a rejected request fails the call before anything reaches the server. Connection settings (host, port, user, private key, passphrase reference, host key policy) live in this plugin's row, and ssh_configure updates them. Each approved command opens a separate SSH connection without a terminal, so cd and exported variables do not persist between calls. Turning the plugin off removes all three tools and leaves no SSH access."
+  }
+}
